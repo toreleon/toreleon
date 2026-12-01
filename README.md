@@ -18,7 +18,7 @@ I have spent five years shipping production ML and LLM systems. Most recently, I
 ## Recent
 
 <!-- BUILD-ACTIVITY:START -->
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — TypeScript · ★ 29.2k · pull requests · 2026-11-28
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — TypeScript · ★ 29.4k · pull requests · 2026-11-28
 - [toreleon/bias-studio](https://github.com/toreleon/bias-studio) — TypeScript · pushes · pull requests · new repo / branch / tag · 2026-11-17
 <!-- BUILD-ACTIVITY:END -->
 
